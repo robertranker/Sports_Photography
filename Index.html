@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="title" content="How Do You Capture Fast Action in Sports Photography?">
+  <meta name="description" content="Learn how to capture fast action in sports photography with expert tips on shutter speed, autofocus, positioning, and more for Rockaway NJ photographers.">
+  <meta name="keywords" content="sports photography, fast action photography, sports photographer, Rockaway NJ, school sports photography">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="">
+  <title>How Do You Capture Fast Action in Sports Photography?</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * { 
+      margin: 0; 
+      padding: 0; 
+      box-sizing: border-box; 
+    }
+    
+    body {
+      font-family: 'Open Sans', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f3f1ec;  /* soft warm background from reference */
+      padding: 20px;
+      color: #2e2e2e;
+      line-height: 1.7;
+      font-weight: 400;
+    }
+    
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    
+    /* new color palette inspired by adamnoahphotography.com/all-star-photography */
+    .header-section {
+      background: #1a1a1a;  /* deep charcoal */
+      color: #f2eee9;
+      padding: 40px 30px;
+      text-align: center;
+      margin-bottom: 40px;
+      border-radius: 12px;
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .header-section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: #c4a27a;  /* accent gold/beige */
+    }
+    
+    .brand-container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+    
+    .brand-logo {
+      width: 80px;
+      height: 80px;
+      margin-right: 20px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+      transition: all 0.4s ease;
+      overflow: hidden;
+      background: #ffffff;
+      border: 3px solid #c4a27a;
+    }
+    
+    .brand-logo:hover {
+      transform: scale(1.1) rotate(5deg);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    }
+    
+    .brand-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      padding: 5px;
+    }
+    
+    .brand-text {
+      text-align: left;
+    }
+    
+    .brand-name {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 2.4rem;
+      font-weight: 700;
+      margin: 0;
+      line-height: 1;
+      color: #ffffff;
+      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+      letter-spacing: 1px;
+    }
+    
+    .brand-tagline {
+      font-size: 1.1rem;
+      opacity: 0.9;
+      margin-top: 8px;
+      color: #c4a27a; /* warm accent */
+      font-weight: 500;
+    }
+    
+    .header-section h1 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 2.5rem;
+      margin: 15px 0;
+      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.2;
+    }
+    
+    .intro-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+    
+    .intro-text {
+      flex: 1;
+      min-width: 300px;
+      background: #ffffff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+      border-top: 5px solid #c4a27a;
+      position: relative;
+    }
+    
+    .intro-text::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: #c4a27a;
+      border-radius: 0 0 12px 12px;
+    }
+    
+    .intro-image {
+      flex: 1;
+      min-width: 300px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+      border-top: 5px solid #c4a27a;
+      transition: all 0.4s ease;
+    }
+    
+    .intro-image:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    }
+    
+    .intro-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.7s ease;
+    }
+    
+    .intro-image img:hover {
+      transform: scale(1.05);
+    }
+    
+    .section {
+      background: #ffffff;
+      padding: 40px;
+      margin-bottom: 35px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      border-left: 5px solid #c4a27a;
+      position: relative;
+    }
+    
+    .section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: #c4a27a;
+      border-radius: 12px 12px 0 0;
+    }
+    
+    .section:hover {
+      transform: translateY(-7px);
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    }
+    
+    .section h2 {
+      color: #1e1e1e; 
+      margin-bottom: 25px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1.8rem;
+      padding-bottom: 15px;
+      border-bottom: 2px solid #c4a27a;
+      display: flex;
+      align-items: center;
+      font-weight: 600;
+    }
+    
+    .section h2 i {
+      margin-right: 18px;
+      color: #ffffff;
+      background: #2b2b2b;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    }
+    
+    .section p {
+      color: #3a3a3a;
+      line-height: 1.8;
+      margin-bottom: 20px;
+      font-size: 1.08rem;
+    }
+    
+    .section ul {
+      margin-left: 25px;
+      margin-bottom: 20px;
+    }
+    
+    .section li {
+      margin-bottom: 10px;
+      position: relative;
+      padding-left: 10px;
+    }
+    
+    .section li::before {
+      content: '•';
+      color: #c4a27a;
+      font-weight: bold;
+      position: absolute;
+      left: -15px;
+    }
+    
+    .conclusion-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+    
+    .conclusion-container h2 {
+      color: #1e1e1e;
+      font-family: 'Montserrat', sans-serif;
+    }
+    
+    .conclusion-text {
+      flex: 1;
+      min-width: 300px;
+      background: #ffffff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+      border-top: 5px solid #c4a27a;
+      position: relative;
+    }
+    
+    .conclusion-text::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: #c4a27a;
+      border-radius: 0 0 12px 12px;
+    }
+    
+    .conclusion-map {
+      flex: 1;
+      min-height: 350px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+      border-top: 5px solid #c4a27a;
+      transition: all 0.4s ease;
+    }
+    
+    .conclusion-map:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    }
+    
+    .conclusion-map iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 350px;
+      border: none;
+    }
+    
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      margin-top: 30px;
+    }
+  
+    .footer {
+      text-align: center;
+      padding: 40px 30px;
+      margin-top: 50px;
+      color: #3a3a3a;
+      font-size: 0.95rem;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+      border-top: 5px solid #c4a27a;
+      position: relative;
+    }
+    
+    .footer::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: #c4a27a;
+      border-radius: 12px 12px 0 0;
+    }
+    
+    .footer a {
+      color: #1e1e1e;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+    
+    .footer a:hover {
+      color: #c4a27a;
+      text-decoration: underline;
+    }
+    
+    .contact-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin: 25px 0;
+      flex-wrap: wrap;
+    }
+    
+    .contact-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 25px;
+      background: #2b2b2b;  /* dark neutral */
+      color: #ffffff;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.4s ease;
+      box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+      font-family: 'Montserrat', sans-serif;
+      border: 1px solid #c4a27a;
+    }
+    
+    .contact-btn:hover {
+      background: #c4a27a;
+      color: #1a1a1a;
+      box-shadow: 0 8px 20px rgba(196, 162, 122, 0.3);
+      border-color: #1a1a1a;
+    }
+    
+    .contact-btn.phone {
+      background: #2b2b2b;
+      color: #ffffff;
+    }
+    
+    .contact-btn.email {
+      background: #2b2b2b;
+      color: #ffffff;
+    }
+    
+    .contact-btn.email:hover {
+      background: #c4a27a;
+      color: #1a1a1a;
+    }
+    
+    .stats-container {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      margin: 40px 0;
+      gap: 20px;
+    }
+    
+    .stat-item {
+      text-align: center;
+      padding: 20px;
+      background: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+      flex: 1;
+      min-width: 200px;
+      transition: transform 0.3s ease;
+      border-top: 4px solid #c4a27a;
+    }
+    
+    .stat-item:hover {
+      transform: translateY(-5px);
+    }
+    
+    .stat-number {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #2b2b2b;
+      margin-bottom: 10px;
+    }
+    
+    .stat-label {
+      font-size: 1rem;
+      color: #555;
+    }
+    
+    .section a {
+      color: #2b2b2b;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s ease;
+      border-bottom: 1px dotted #c4a27a;
+    }
+    
+    .section a:hover {
+      color: #c4a27a;
+      text-decoration: none;
+      border-bottom: 1px solid #2b2b2b;
+    }
+    
+    @media (max-width: 768px) {
+      .header-section h1 {
+        font-size: 2rem;
+      }
+      
+      .brand-name {
+        font-size: 2rem;
+      }
+      
+      .brand-logo {
+        width: 70px;
+        height: 70px;
+      }
+      
+      .intro-container, .conclusion-container {
+        flex-direction: column;
+      }
+      
+      .section h2 {
+        font-size: 1.6rem;
+      }
+      
+      .section h2 i {
+        width: 45px;
+        height: 45px;
+        font-size: 0.9em;
+      }
+      
+      .contact-buttons {
+        flex-direction: column;
+        align-items: center;
+      }
+      
+      .contact-btn {
+        width: 100%;
+        max-width: 280px;
+        justify-content: center;
+      }
+      
+      .stats-container {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header Section -->
+  <div class="container header-section">
+    <div class="brand-container">
+      <div class="brand-logo">
+        <img src="https://adamnoahphotography.com/wp-content/uploads/2025/02/All-Star-Photography-Logo-full-color.svg">
+      </div>
+      <div class="brand-text">
+        <h1 class="brand-name">All Star Photography</h1>
+        <div class="brand-tagline">Professional Sports Photography</div>
+      </div>
+    </div>
+    <h1>How Do You Capture Fast Action in Sports Photography?</h1>
+    <p style="max-width: 800px; margin: 15px auto 0; font-size: 1.2rem; opacity: 0.9;">Freezing the moment with skill, timing, and precision</p>
+  </div>
+
+  <!-- Introduction Section with Image -->
+  <div class="container intro-container">
+    <div class="intro-text">
+      <p>Capturing fast action in sports photography is both an art and a science. The speed, unpredictability, and emotion of athletic competition create powerful visual moments but only if you know how to anticipate and freeze them at exactly the right time. Whether you are photographing a championship football game, a high-energy basketball match, or a youth tournament, mastering motion is essential.</p>
+      <p>For professionals offering <a href="https://www.google.com/search?kgmid=/g/11x2hkwtrr&q" style="color: #2b2b2b;"><strong>Sports Photography </strong></a>in Rockaway NJ, the challenge is even greater. Local athletes, schools, and families expect images that showcase intensity, teamwork, and achievement. A skilled Photographer must understand not only camera settings, but also timing, positioning, lighting, and the rhythm of the sport itself. In this article, we’ll explore exactly how to capture fast action effectively and consistently.</p>
+    </div>
+    <div class="intro-image">
+      <img src="https://media.istockphoto.com/id/1127113519/photo/american-football.jpg?s=612x612&w=0&k=20&c=eGKz9b8T33QZBLmLTHnpB0UAf2CUjsHdIo7iv3W4Ps8="/>
+    </div>
+  </div>
+
+  <!-- Stats section (custom for sports) -->
+  <div class="container">
+    <div class="stats-container">
+      <div class="stat-item">
+        <div class="stat-number">1/1000s</div>
+        <div class="stat-label">Min Shutter Speed</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">10+fps</div>
+        <div class="stat-label">Burst Mode</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">100%</div>
+        <div class="stat-label">Timing & Anticipation</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- All article sections -->
+  <div class="container section">
+    <h2><i class="fas fa-running"></i> Understanding the Nature of Sports Movement</h2>
+    <p>The first step in capturing fast action is understanding how sports movement works. Every sport has its own pace and predictable patterns. In basketball, players drive toward the hoop. In soccer, the action builds as the ball advances toward the goal. In baseball, the most explosive moment happens at the crack of the bat.</p>
+    <p>A professional Photographer studies the flow of the game before even lifting the camera. Anticipation is more important than reaction. If you wait until the action happens, you’re already too late. Instead, observe players’ body language and anticipate where the peak moment will occur.</p>
+    <p>For those specializing in Sports Photography in Rockaway NJ, local school games and community leagues offer great opportunities to learn these rhythms. The more familiar you are with the sport, the better your timing will be.</p>
+  </div>
+
+  <div class="container section">
+    <h2><i class="fas fa-camera"></i> Choosing the Right Camera and Lens</h2>
+    <p>Equipment plays a major role in freezing motion. A camera with a fast burst mode and quick autofocus system is essential. Continuous shooting allows you to capture multiple frames in a split second, increasing the chance of getting the perfect shot.</p>
+    <p>Lens choice is equally important. A telephoto lens lets you zoom in on distant action without interfering with play. Wide apertures help bring in more light and create background blur, isolating athletes from distractions.</p>
+    <p>Professional Photography services often invest in high-quality gear because it directly impacts image clarity and sharpness. However, equipment alone is not enough. Knowing how to use it properly makes the real difference.</p>
+  </div>
+
+  <div class="container section">
+    <h2><i class="fas fa-hourglass-half"></i> Mastering Shutter Speed for Action Shots</h2>
+    <p>Shutter speed is the most critical setting for action photography. To freeze fast movement, you typically need a shutter speed of at least 1/1000 of a second. For extremely fast sports like hockey or football, even faster speeds may be required.</p>
+    <p>If the shutter speed is too slow, motion blur will ruin the image. However, sometimes controlled motion blur can add drama when used intentionally. For example, panning the camera while tracking a runner can keep the athlete sharp while blurring the background.</p>
+    <p>In Sports Photography in Rockaway NJ, lighting conditions vary widely depending on the venue. Outdoor daytime games provide ample light, but evening or indoor arenas may require adjustments. A knowledgeable Photographer understands how to balance shutter speed with other settings.</p>
+  </div>
+
+  <div class="container section">
+    <h2><i class="fas fa-crosshairs"></i> Using the Right Autofocus Techniques</h2>
+    <p>Autofocus settings are just as important as shutter speed. Continuous autofocus mode allows the camera to track moving subjects automatically. Instead of focusing once and recomposing, the camera constantly adjusts as the athlete moves.</p>
+    <p>Focus point selection also matters. Many professionals prefer using dynamic focus zones rather than a single point, especially when photographing unpredictable movements.</p>
+    <p>During school sports photography assignments, players often move in tight groups. Using the correct autofocus setting ensures you lock onto the intended athlete instead of someone in the background.</p>
+  </div>
+
+  <div class="container section">
+    <h2><i class="fas fa-sun"></i> Managing ISO and Lighting Conditions</h2>
+    <p>Lighting can make or break action shots. Outdoor games during the day offer bright, natural light, which makes freezing motion easier. However, cloudy weather or indoor gymnasiums present challenges.</p>
+    <p>Increasing ISO helps compensate for low light while maintaining fast shutter speeds. Modern cameras handle higher ISO levels better than ever, but too much can introduce noise.</p>
+    <p>For Indoor and outdoor shoot situations, understanding how to adapt quickly is crucial. A seasoned Photographer adjusts settings seamlessly as lighting conditions change, ensuring consistent quality throughout the event.</p>
+  </div>
+
+  <div class="container section">
+    <h2><i class="fas fa-map-pin"></i> Positioning Yourself Strategically</h2>
+    <p>Where you stand affects everything. Good positioning allows you to capture facial expressions, intensity, and peak action. Standing near the end zone in football or along the baseline in basketball increases your chances of dramatic shots.</p>
+    <p>In Sports Photography in Rockaway NJ, local fields and gyms may have space limitations. Knowing the venue in advance helps you plan your angles. Shooting from a lower angle can make athletes appear more powerful and dynamic.</p>
+    <p>Strategic positioning also improves safety. Sports can be unpredictable, and staying alert ensures you avoid interference while still capturing incredible moments.</p>
+  </div>
+
+  <div class="container section">
+    <h2><i class="fas fa-clock"></i> Timing and Anticipation Techniques</h2>
+    <p>Great action photography relies heavily on timing. Instead of holding down the shutter continuously, experienced professionals learn to anticipate key moments. Watching the quarterback wind up for a pass or seeing a striker approach the goal signals that action is about to peak.</p>
+    <p>Timing also involves emotional awareness. Celebrations after a goal or reactions to a close play often produce the most memorable images.</p>
+    <p>Photographers providing Photography services for schools and teams understand that parents value both action shots and emotional reactions. Combining these elements creates a complete story of the game.</p>
+  </div>
+
+  <div class="container section">
+    <h2><i class="fas fa-heart"></i> Capturing Emotion Alongside Action</h2>
+    <p>While freezing motion is important, capturing emotion elevates the photograph. Determination in an athlete’s eyes, the excitement of teammates, and the joy of victory all add depth to the image.</p>
+    <p>School sports photography especially benefits from emotional storytelling. Parents want to see their child’s passion and effort reflected in every image.</p>
+    <p>A skilled <a href="https://maps.app.goo.gl/pqqnifQPoangy2yp7" style="color: #2b2b2b;"><strong>Photographer</strong></a> blends technical precision with storytelling instincts. Action without emotion feels incomplete, and emotion without clarity loses impact. The best sports images combine both seamlessly.</p>
+  </div>
+
+  <div class="container section">
+    <h2><i class="fas fa-arrow-left"></i> Adjusting for Indoor and Outdoor Shoot Challenges</h2>
+    <p>Each environment presents unique challenges. Outdoor shoots must account for changing sunlight, shadows, and weather conditions. Indoor arenas often have mixed lighting, flickering lights, and limited brightness.</p>
+    <p>For Indoor and outdoor shoot scenarios, preparation is key. Arriving early to test lighting conditions and adjust white balance settings saves time later.</p>
+    <p>Professionals specializing in Sports Photography in Rockaway NJ are familiar with local venues and their specific lighting quirks. This experience allows them to adapt quickly and consistently deliver high-quality results.</p>
+  </div>
+
+  <div class="container section">
+    <h2><i class="fas fa-edit"></i> Editing to Enhance Fast Action Images</h2>
+    <p>Post-processing is the final step in perfecting sports images. Editing software can enhance sharpness, adjust exposure, and fine-tune colors to make images more dynamic.</p>
+    <p>Cropping can also improve composition by eliminating distractions. However, strong editing begins with a strong original capture. No amount of editing can fix severe blur caused by incorrect shutter speed.</p>
+    <p>Professional Photography services include careful editing to ensure athletes look their best. Clean, vibrant images highlight uniforms, facial expressions, and movement effectively.</p>
+  </div>
+
+  <div class="container section">
+    <h2><i class="fas fa-school"></i> Building Experience Through School Sports Photography</h2>
+    <p>One of the best ways to improve action photography skills is through consistent practice. School sports photography offers countless opportunities to refine timing, autofocus techniques, and positioning strategies.</p>
+    <p>Youth leagues and high school competitions in Rockaway NJ provide dynamic environments where photographers can develop confidence. Every game presents new challenges and learning opportunities.</p>
+    <p>Over time, a Photographer develops instinct. Instead of thinking about settings constantly, adjustments become second nature. This confidence allows greater focus on creativity and storytelling.</p>
+  </div>
+
+  <!-- Conclusion Section with Map (updated location) -->
+  <div class="container conclusion-container">
+    <div class="conclusion-text">
+      <h2><i class="fas fa-check-circle"></i> Conclusion</h2>
+      <p>Capturing fast action in sports photography requires preparation, technical knowledge, anticipation, and creativity. From mastering shutter speed and autofocus to choosing the right position and adapting to lighting conditions, every detail matters. The difference between an average image and a powerful one often comes down to timing and experience.</p>
+      <p>For professionals specializing in <a href="https://maps.app.goo.gl/pqqnifQPoangy2yp7" style="color: #2b2b2b;"><strong>expert sports photography</strong></a> in Rockaway NJ, delivering high-quality action shots means understanding both the sport and the community. Whether providing comprehensive Photography services for local teams, handling school sports photography assignments, or managing an Indoor and outdoor shoot, success comes from blending technical skill with passion.</p>
+      <p>A dedicated Photographer does more than freeze motion. They capture determination, teamwork, and unforgettable moments that athletes and families will treasure for years. By combining the right equipment, strategic positioning, and sharp anticipation, you can consistently create compelling sports images that truly stand out.</p>
+    </div>
+    <div class="conclusion-map">
+      <!-- New Google Maps embed for 18 Roanoke Ave, Rockaway, NJ 07866 -->
+      <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3015.08667489694!2d-74.5156145!3d40.9138454!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c30b0d702114bb%3A0x7c62a25c8df2e908!2sAll%20Star%20Photography!5e0!3m2!1sen!2s!4v1772055748577!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+
+  <!-- Footer with updated address and phone -->
+  <div class="container footer">
+    <p>© 2026 All Star Photography. All rights reserved. | Professional Sports Photography Rockaway NJ</p>
+    
+    <div class="contact-buttons">
+      <a href="tel:+12013961675" class="contact-btn phone">
+        <i class="fas fa-phone"></i> (201) 396-1675
+      </a>
+      <a href="mailto:info@actioncapturesports.com" class="contact-btn email">
+        <i class="fas fa-envelope"></i> adametti3@yahoo.com
+      </a>
+    </div>
+    
+    <p><strong>All Star Photography</strong><br>18 Roanoke Ave, Rockaway, NJ 07866, USA</p>
+    <p>Ready to capture your team's best moments? Contact us today!</p>
+  </div>
+
+</body>
+</html>
